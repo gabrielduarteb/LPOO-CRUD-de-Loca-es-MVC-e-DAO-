@@ -1,0 +1,2 @@
+from .veiculo_controller import VeiculoController
+from .locacao_controller import LocacaoController
